@@ -23,6 +23,10 @@ Each texture image is modeled as a graph where pixels are nodes and nearby pixel
   <img src="img/complex_network.gif" alt="Complex network layers as the threshold changes" width="600"/>
 </p>
 
+## License
+
+Code and documentation in this repository are released under the [MIT License](LICENSE). The texture image datasets are **not** covered by this license; see [`dataset/README.md`](dataset/README.md) for their sources, citations, and usage conditions.
+
 ## Reference
 
 ```bibtex
