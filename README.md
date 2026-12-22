@@ -5,7 +5,11 @@
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
   <img src="./img/networkx_badge.svg" alt="NetworkX"/>
 </p>
-This project reproduces the texture analysis and classification method by Backes, Casanova & Bruno (2013). All Brodatz experiments are in the notebook [`Texture_Classification_Brodatz.ipynb`](notebook/Texture_Classification_Brodatz.ipynb).
+This project reproduces the texture analysis and classification method by Backes, Casanova & Bruno (2013). Experiments are in:
+
+- Brodatz: [`Texture_Classification_Brodatz.ipynb`](notebook/Texture_Classification_Brodatz.ipynb)
+- VISTEX: [`Texture_Classification_VISTEX.ipynb`](notebook/Texture_Classification_VISTEX.ipynb)
+- USPtex: [`Texture_Classification_USPtex.ipynb`](notebook/Texture_Classification_USPtex.ipynb)
 
 ## Complex Network
 
