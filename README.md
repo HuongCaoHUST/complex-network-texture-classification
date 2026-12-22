@@ -2,7 +2,15 @@
 
 This project reproduces the texture analysis and classification method by Backes, Casanova & Bruno (2013). All experiments are in the notebook [`Texture_Classification.ipynb`](Texture_Classification.ipynb).
 
+## Complex Network
 
+Each texture image is modeled as a graph where pixels are nodes and nearby pixels are connected according to their intensity difference. Varying the threshold `t` reveals how the network structure evolves across layers:
+
+<p align="center">
+  <img src="img/complex_network.gif" alt="Complex network layers as the threshold changes" width="600"/>
+</p>
+
+## Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
