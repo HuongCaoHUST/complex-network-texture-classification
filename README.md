@@ -7,9 +7,13 @@
 </p>
 This project reproduces the texture analysis and classification method by Backes, Casanova & Bruno (2013). Experiments are in:
 
-- Brodatz: [`Texture_Classification_Brodatz.ipynb`](notebook/Texture_Classification_Brodatz.ipynb)
-- VISTEX: [`Texture_Classification_VISTEX.ipynb`](notebook/Texture_Classification_VISTEX.ipynb)
-- USPtex: [`Texture_Classification_USPtex.ipynb`](notebook/Texture_Classification_USPtex.ipynb)
+| Dataset | Notebook | Run in Colab |
+| :--- | :--- | :---: |
+| Brodatz | [`Texture_Classification_Brodatz.ipynb`](notebook/Texture_Classification_Brodatz.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HuongCaoHUST/complex-network-texture-classification/blob/master/notebook/Texture_Classification_Brodatz.ipynb) |
+| VISTEX | [`Texture_Classification_VISTEX.ipynb`](notebook/Texture_Classification_VISTEX.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HuongCaoHUST/complex-network-texture-classification/blob/master/notebook/Texture_Classification_VISTEX.ipynb) |
+| USPtex | [`Texture_Classification_USPtex.ipynb`](notebook/Texture_Classification_USPtex.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HuongCaoHUST/complex-network-texture-classification/blob/master/notebook/Texture_Classification_USPtex.ipynb) |
+
+> **Note:** On Colab, the notebook clones the repository automatically to get `src/`. Image datasets are not stored in Git, so upload/copy the `dataset/` folder to `/content/dataset` (or mount Google Drive and link it there) before running.
 
 ## Complex Network
 
