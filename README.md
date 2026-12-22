@@ -1,11 +1,8 @@
-# Reproducing: Texture Analysis and Classification — A Complex Network-Based Approach
+![Reproducing: Texture Analysis and Classification — A Complex Network-Based Approach](img/banner.png)
 
 This project reproduces the texture analysis and classification method by Backes, Casanova & Bruno (2013). All experiments are in the notebook [`Texture_Classification.ipynb`](Texture_Classification.ipynb).
 
 
-## Tech Stack
-
-**Have worked in:**
 
 <p align="left">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
