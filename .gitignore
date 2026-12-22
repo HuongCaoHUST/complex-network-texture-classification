@@ -1,2 +1,3 @@
 *.pdf
 dataset/*
+!dataset/README.md

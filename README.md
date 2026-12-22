@@ -25,4 +25,5 @@ This project reproduces the texture analysis and classification method by Backes
   url = {https://www.sciencedirect.com/science/article/pii/S0020025512004677},
   author = {André Ricardo Backes and Dalcimar Casanova and Odemir Martinez Bruno},
   keywords = {Texture analysis, Texture recognition, Complex network}
+}
 ```
