@@ -1,5 +1,3 @@
-"""Complex-network texture analysis and classification package."""
-
 from .baselines import (
     DCT_MASKS,
     build_dct_masks,
@@ -19,14 +17,32 @@ from .features import (
     network_signature,
 )
 from .graph import build_graph, degree_map, degree_maps, disk_offsets
+from .network_maps import (
+    approximate_closeness,
+    clique_map,
+    closeness_map,
+    component_map,
+    pagerank_map,
+)
+from .visualization import (
+    plot_clique_maps,
+    plot_closeness_maps,
+    plot_component_maps,
+    plot_degree_maps,
+    plot_pagerank_maps,
+)
 
 __all__ = [
     "DCT_MASKS",
     "DEFAULT_FEATURES",
+    "approximate_closeness",
     "build_dct_masks",
     "build_dataset",
     "build_gabor_bank",
     "build_graph",
+    "clique_map",
+    "closeness_map",
+    "component_map",
     "dct_features",
     "degree_map",
     "degree_maps",
@@ -41,4 +57,10 @@ __all__ = [
     "make_lda",
     "multilayer_features",
     "network_signature",
+    "pagerank_map",
+    "plot_clique_maps",
+    "plot_closeness_maps",
+    "plot_component_maps",
+    "plot_degree_maps",
+    "plot_pagerank_maps",
 ]
