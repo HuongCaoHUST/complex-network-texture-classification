@@ -5,10 +5,12 @@ This project reproduces the texture analysis and classification method by Backes
 
 ## Tech Stack
 
+**Have worked in:**
+
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="40" alt="scikit-learn" title="scikit-learn"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="40" alt="OpenCV" title="OpenCV"/>
-  <img src="https://networkx.org/_static/networkx_logo.svg" height="40" alt="NetworkX" title="NetworkX"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="./img/networkx_badge.svg" alt="NetworkX"/>
 </p>
 
 ## Reference
