@@ -23,6 +23,14 @@ Each texture image is modeled as a graph where pixels are nodes and nearby pixel
   <img src="img/complex_network.gif" alt="Complex network layers as the threshold changes" width="600"/>
 </p>
 
+### Node-Level Feature Maps
+
+<p align="center">
+  <img src="img/complex_network_feature_maps.png" alt="Degree, closeness, component, clique, and PageRank maps for Brodatz D3, VISTEX Fabric, and USPtex c003 at t = 0.1" width="100%"/>
+</p>
+
+At threshold `t = 0.1`, the same node-level descriptors are computed on three texture families (rows: Brodatz `D3`, VISTEX `Fabric`, USPtex `c003`). The columns show the original texture followed by its **degree**, **closeness**, **connected component**, **clique number**, and **PageRank** maps, illustrating how the complex-network representation captures distinct structural patterns for each texture.
+
 ## License
 
 Code and documentation in this repository are released under the [MIT License](LICENSE). The texture image datasets are **not** covered by this license; see [`dataset/README.md`](dataset/README.md) for their sources, citations, and usage conditions.
