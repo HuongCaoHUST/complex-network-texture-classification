@@ -15,6 +15,20 @@ This project reproduces the texture analysis and classification method by Backes
 
 > **Note:** On Colab, the notebook clones the repository automatically to get `src/`. Image datasets are not stored in Git, so upload/copy the `dataset/` folder to `/content/dataset` (or mount Google Drive and link it there) before running.
 
+## Pipeline Overview
+
+<p align="center">
+  <img src="img/pipeline_model_diagram.png" alt="Texture classification pipeline: input image, feature extraction, LDA classifier, and output texture type" width="100%"/>
+</p>
+
+The workflow follows four stages:
+
+1. **Input image** — a grayscale texture image (for example, from Brodatz, VISTEX, or USPtex).
+2. **Feature extraction (structural analysis and statistics)** — the image is modeled as a multilayer complex network in which pixels are nodes and nearby pixels are connected according to their intensity difference. Over a sweep of edge-weight thresholds, descriptors of the degree distribution (`mean`, `contrast`, `energy`, `entropy`) are computed and concatenated into a single texture signature. See `src/graph.py` and `src/features.py`.
+3. **Classifier (LDA)** — Linear Discriminant Analysis is fitted on the texture signatures and evaluated with Leave-One-Out cross-validation. See `src/classify.py`.
+4. **Output label** — the predicted texture type (class label).
+
+
 ## Complex Network
 
 Each texture image is modeled as a graph where pixels are nodes and nearby pixels are connected according to their intensity difference. Varying the threshold `t` reveals how the network structure evolves across layers:
