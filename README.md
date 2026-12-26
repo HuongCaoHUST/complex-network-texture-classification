@@ -15,6 +15,14 @@ This project reproduces the texture analysis and classification method by Backes
 
 > **Note:** On Colab, the notebook clones the repository automatically to get `src/`. Image datasets are not stored in Git, so upload/copy the `dataset/` folder to `/content/dataset` (or mount Google Drive and link it there) before running.
 
+## Complex Network
+
+Each texture image is modeled as a graph where pixels are nodes and nearby pixels are connected according to their intensity difference. Varying the threshold `t` reveals how the network structure evolves across layers:
+
+<p align="center">
+  <img src="img/complex_network.gif" alt="Complex network layers as the threshold changes" width="600"/>
+</p>
+
 ## Pipeline Overview
 
 <p align="center">
@@ -28,16 +36,16 @@ The workflow follows four stages:
 3. **Classifier (LDA)** — Linear Discriminant Analysis is fitted on the texture signatures and evaluated with Leave-One-Out cross-validation. See `src/classify.py`.
 4. **Output label** — the predicted texture type (class label).
 
+At each threshold layer, the four descriptors are computed from the degree distribution $p(i)$, where $i = 0, \ldots, k$:
 
-## Complex Network
+| Feature | Formula |
+| :---: | :---: |
+| **Mean** | $\mu = \sum_{i=0}^{k} i\,p(i)$ |
+| **Energy** | $E = \sum_{i=0}^{k} p(i)^2$ |
+| **Contrast** | $C = \sum_{i=0}^{k} i^2\,p(i)$ |
+| **Entropy** | $H = -\sum_{i=0}^{k} p(i)\log_2[p(i)]$ |
 
-Each texture image is modeled as a graph where pixels are nodes and nearby pixels are connected according to their intensity difference. Varying the threshold `t` reveals how the network structure evolves across layers:
-
-<p align="center">
-  <img src="img/complex_network.gif" alt="Complex network layers as the threshold changes" width="600"/>
-</p>
-
-### Node-Level Feature Maps
+## Node-Level Feature Maps
 
 <p align="center">
   <img src="img/complex_network_feature_maps.png" alt="Degree, closeness, component, clique, and PageRank maps for Brodatz D3, VISTEX Fabric, and USPtex c003 at t = 0.1" width="100%"/>
